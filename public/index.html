@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>USIU First-Year Companion (v1)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>USIU First-Year Companion</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="welcome-heading">
+      <h2 id="greeting">Hello!</h2>
+      <p>Welcome to your quick orientation helper. This tiny tool estimates weekly transport and snack costs. Replace the Student ID placeholder in the summary with your real ID before submitting.</p>
+      <div class="controls">
+        <button id="run" type="button">Run Estimator</button>
+        <button id="theme" type="button">Toggle Theme</button>
+        <button id="reset" type="button">Reset Summary</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="summary-heading">
+      <h3 id="summary-heading">Weekly Summary</h3>
+      <pre id="summary">Run the estimator to see your weekly plan…</pre>
+    </section>
+  </main>
+
+  <footer>
+    <small>© USIU Student Affairs (Demo v1)</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
